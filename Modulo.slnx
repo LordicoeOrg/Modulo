@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Modulo.App.Tests/Modulo.App.Tests.csproj" />
+  <Project Path="Modulo.App/Modulo.App.csproj" />
+</Solution>
